@@ -1,0 +1,138 @@
+.games-page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+.games-header {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.games-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+  background: linear-gradient(135deg, var(--gold), var(--cyan));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.games-header p {
+  color: var(--text-muted);
+  font-size: 1.1rem;
+}
+
+.games-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.game-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 1.5rem;
+  background: linear-gradient(145deg, var(--bg-card), var(--bg-card2));
+  border: 2px solid transparent;
+  border-radius: 16px;
+  transition: all 0.3s;
+  animation: slideIn 0.4s ease-out forwards;
+  animation-delay: var(--delay);
+  opacity: 0;
+}
+
+.game-item:hover {
+  border-color: var(--game-color);
+  transform: translateX(10px);
+  box-shadow: 0 10px 40px rgba(0,0,0,0.3);
+}
+
+.game-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  background: linear-gradient(135deg, var(--bg-deep), var(--bg-card));
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  border: 2px solid var(--game-color);
+}
+
+.game-icon {
+  font-size: 2.5rem;
+}
+
+.game-info {
+  flex: 1;
+}
+
+.game-title {
+  font-size: 1.5rem;
+  color: var(--text);
+  margin-bottom: 0.5rem;
+}
+
+.game-desc {
+  color: var(--text-muted);
+  margin-bottom: 0.75rem;
+}
+
+.game-meta {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.meta-tag {
+  padding: 0.25rem 0.75rem;
+  background: var(--bg-deep);
+  border-radius: 20px;
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.meta-tag.difficulty {
+  background: rgba(255,212,0,0.15);
+  color: var(--gold);
+}
+
+.game-action {
+  width: 60px;
+  display: flex;
+  justify-content: center;
+}
+
+.play-btn {
+  width: 50px;
+  height: 50px;
+  background: linear-gradient(135deg, var(--game-color), transparent);
+  border: 2px solid var(--game-color);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  color: var(--game-color);
+  transition: all 0.3s;
+}
+
+.game-item:hover .play-btn {
+  background: var(--game-color);
+  color: var(--bg-deep);
+  box-shadow: 0 0 20px var(--game-color);
+}
+
+@media (max-width: 600px) {
+  .game-item {
+    flex-direction: column;
+    text-align: center;
+  }
+  .game-action {
+    display: none;
+  }
+  .game-meta {
+    justify-content: center;
+  }
+}
